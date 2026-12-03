@@ -1,4 +1,4 @@
-with open('input/smallinput.txt') as f:
+with open('input/sinput.txt') as f:
 	lines = f.read().split("\n")
 	print(lines)
 
